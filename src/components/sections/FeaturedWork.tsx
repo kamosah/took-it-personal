@@ -8,7 +8,7 @@ const experience = [
     role: "VP, React Lead Software Engineer",
     impact:
       "Leading front-end architecture for a firm-wide React/TypeScript component library consumed by 5,000+ developers building consumer banking experiences used by millions of customers.",
-    tags: ["React", "TypeScript", "Design Systems", "D3"],
+    tags: ["React", "TypeScript", "Design Systems", "Vanilla Extract", "D3"],
     url: null,
   },
   {

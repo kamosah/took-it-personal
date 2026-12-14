@@ -12,7 +12,7 @@ const experience = [
     company: "JPMorgan Chase",
     role: "VP, React Lead Software Engineer",
     bullets: [
-      "Lead front-end architecture for a firm-wide React and TypeScript composable component library consumed by 5,000+ developers, defining reusable component APIs and patterns behind consumer banking experiences for millions of customers.",
+      "Lead front-end architecture for a firm-wide React and TypeScript component library used by 5,000+ developers, shaping the reusable APIs and Vanilla Extract theming that power consumer banking experiences for millions of customers.",
       "Diagnosed and resolved a range of accessibility and customer-impacting defects across multiple components, tracing issues to root cause and shipping backward-compatible fixes that downstream teams adopted with no API changes.",
       "Built and shipped multiple design-system components from the ground up, including a data-visualization component in D3 and a rich-text component, each carried through implementation, design QA, accessibility sign-off, and release validation.",
     ],
