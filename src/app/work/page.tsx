@@ -12,12 +12,11 @@ const experience = [
     company: "JPMorgan Chase",
     role: "VP, React Lead Software Engineer",
     bullets: [
-      "Lead front-end architecture for a firm-wide React/TypeScript composable component library consumed by 5,000+ developers building consumer banking experiences used by millions of customers.",
-      "Delivered MarkdownText and BarChart (D3) components end-to-end — from core implementation through token and spacing work to ADA and VQA sign-off — with Storybook API playgrounds and composition examples for design review.",
-      "Authored a cross-platform charting architecture proposal spanning web, Android, and iOS, defining a shared zero-anchored tick and label rule with fixture tests so every platform renders consistent axes.",
-      "Raised release quality by standardizing component props through zero-breaking-change migrations, adding semver and minVersion enforcement, and scripting prerelease build, pack, and install validation into one repeatable command.",
+      "Lead front-end architecture for a firm-wide React and TypeScript composable component library consumed by 5,000+ developers, defining reusable component APIs and patterns behind consumer banking experiences for millions of customers.",
+      "Diagnosed and resolved a range of accessibility and customer-impacting defects across multiple components, tracing issues to root cause and shipping backward-compatible fixes that downstream teams adopted with no API changes.",
+      "Built and shipped multiple design-system components from the ground up, including a data-visualization component in D3 and a rich-text component, each carried through implementation, design QA, accessibility sign-off, and release validation.",
     ],
-    tags: ["React", "TypeScript", "Design Systems", "D3", "Accessibility", "Storybook"],
+    tags: ["React", "TypeScript", "Design Systems", "Vanilla Extract", "D3", "Accessibility", "Storybook"],
   },
   {
     period: "2025 – 2026",
@@ -100,7 +99,7 @@ const experience = [
 ]
 
 const skills: Record<string, string[]> = {
-  Frontend: ["React", "TypeScript", "Next.js", "GraphQL", "React Query", "Redux", "Framer Motion", "Material UI", "Tailwind CSS"],
+  Frontend: ["React", "TypeScript", "Next.js", "GraphQL", "React Query", "Redux", "Framer Motion", "Material UI", "Tailwind CSS", "Vanilla Extract"],
   Backend: ["Python", "FastAPI", "Node.js", "Flask", "PostgreSQL", "pgvector", "REST APIs"],
   Tooling: ["Jest", "Cypress", "Docker", "CI/CD", "LaunchDarkly", "Figma", "Storybook"],
   "AI/ML": ["LangGraph", "RAG pipelines", "pgvector", "SSE streaming", "LLM evaluation"],
