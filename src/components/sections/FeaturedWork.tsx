@@ -3,7 +3,16 @@ import Badge from "@/components/ui/Badge";
 
 const experience = [
   {
-    period: "2025 – Now",
+    period: "2026 – Now",
+    company: "JPMorgan Chase",
+    role: "VP, React Lead Software Engineer",
+    impact:
+      "Leading front-end architecture for a firm-wide React/TypeScript component library consumed by 5,000+ developers building consumer banking experiences used by millions of customers.",
+    tags: ["React", "TypeScript", "Design Systems", "D3"],
+    url: null,
+  },
+  {
+    period: "2025 – 2026",
     company: "Alignerr",
     role: "Software Engineer",
     impact:

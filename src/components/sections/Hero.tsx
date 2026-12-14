@@ -60,8 +60,8 @@ export default function Hero() {
           )}
         </h1>
         <p className="font-body text-lg text-text-secondary leading-relaxed max-w-xl mb-8">
-          Frontend-leaning fullstack engineer with 6+ years across healthtech, fintech, and crisis intervention.
-          Currently evaluating AI code for Anthropic and building Olympus, a document intelligence platform.
+          Frontend-leaning fullstack engineer with 7+ years across healthtech, fintech, and crisis intervention.
+          Currently leading front-end architecture for JPMorgan Chase&apos;s React component library and building Olympus, a document intelligence platform.
         </p>
         <div className="flex flex-wrap gap-4">
           <Button href="/work">View my work →</Button>
